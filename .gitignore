@@ -1,0 +1,40 @@
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secret files
+.env
+.env.*
+
+# Model checkpoints
+*.pth
+*.pt
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+
+# Training checkpoints
+Task_4/output/checkpoints/
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+
+# Temporary files
+.ipynb_checkpoints/
+
+Task_4/output/checkpoints/

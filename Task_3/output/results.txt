@@ -1,0 +1,4 @@
+TF-IDF Accuracy: 1.0
+TF-IDF Macro F1: 1.0
+GloVe Accuracy: 1.0
+GloVe Macro F1: 1.0

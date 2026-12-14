@@ -1,0 +1,3 @@
+Model	Accuracy	Macro F1	Training Time (seconds)	Inference Time (seconds/sample)
+TF-IDF	1.0	1.0	0.09714651107788086	0.00021697746382819282
+DistilBERT	1.0	1.0	75.89827537536621	0.010939495431052314

@@ -1,0 +1,361 @@
+text,label
+I love the excellent service phone,positive
+I love the excellent service laptop,positive
+I love the excellent service application,positive
+I love the excellent service website,positive
+I love the excellent service service,positive
+I love the excellent service delivery,positive
+I love the excellent service product,positive
+I love the excellent service account,positive
+I love the excellent service order,positive
+I love the excellent service support,positive
+The product is amazing and useful phone,positive
+The product is amazing and useful laptop,positive
+The product is amazing and useful application,positive
+The product is amazing and useful website,positive
+The product is amazing and useful service,positive
+The product is amazing and useful delivery,positive
+The product is amazing and useful product,positive
+The product is amazing and useful account,positive
+The product is amazing and useful order,positive
+The product is amazing and useful support,positive
+Very happy with the quality phone,positive
+Very happy with the quality laptop,positive
+Very happy with the quality application,positive
+Very happy with the quality website,positive
+Very happy with the quality service,positive
+Very happy with the quality delivery,positive
+Very happy with the quality product,positive
+Very happy with the quality account,positive
+Very happy with the quality order,positive
+Very happy with the quality support,positive
+Great experience and fast delivery phone,positive
+Great experience and fast delivery laptop,positive
+Great experience and fast delivery application,positive
+Great experience and fast delivery website,positive
+Great experience and fast delivery service,positive
+Great experience and fast delivery delivery,positive
+Great experience and fast delivery product,positive
+Great experience and fast delivery account,positive
+Great experience and fast delivery order,positive
+Great experience and fast delivery support,positive
+The support team was helpful phone,positive
+The support team was helpful laptop,positive
+The support team was helpful application,positive
+The support team was helpful website,positive
+The support team was helpful service,positive
+The support team was helpful delivery,positive
+The support team was helpful product,positive
+The support team was helpful account,positive
+The support team was helpful order,positive
+The support team was helpful support,positive
+I am satisfied with the service phone,positive
+I am satisfied with the service laptop,positive
+I am satisfied with the service application,positive
+I am satisfied with the service website,positive
+I am satisfied with the service service,positive
+I am satisfied with the service delivery,positive
+I am satisfied with the service product,positive
+I am satisfied with the service account,positive
+I am satisfied with the service order,positive
+I am satisfied with the service support,positive
+Wonderful product and good price phone,positive
+Wonderful product and good price laptop,positive
+Wonderful product and good price application,positive
+Wonderful product and good price website,positive
+Wonderful product and good price service,positive
+Wonderful product and good price delivery,positive
+Wonderful product and good price product,positive
+Wonderful product and good price account,positive
+Wonderful product and good price order,positive
+Wonderful product and good price support,positive
+Excellent customer experience phone,positive
+Excellent customer experience laptop,positive
+Excellent customer experience application,positive
+Excellent customer experience website,positive
+Excellent customer experience service,positive
+Excellent customer experience delivery,positive
+Excellent customer experience product,positive
+Excellent customer experience account,positive
+Excellent customer experience order,positive
+Excellent customer experience support,positive
+The app works perfectly phone,positive
+The app works perfectly laptop,positive
+The app works perfectly application,positive
+The app works perfectly website,positive
+The app works perfectly service,positive
+The app works perfectly delivery,positive
+The app works perfectly product,positive
+The app works perfectly account,positive
+The app works perfectly order,positive
+The app works perfectly support,positive
+Very good service and quality phone,positive
+Very good service and quality laptop,positive
+Very good service and quality application,positive
+Very good service and quality website,positive
+Very good service and quality service,positive
+Very good service and quality delivery,positive
+Very good service and quality product,positive
+Very good service and quality account,positive
+Very good service and quality order,positive
+Very good service and quality support,positive
+I would recommend this product phone,positive
+I would recommend this product laptop,positive
+I would recommend this product application,positive
+I would recommend this product website,positive
+I would recommend this product service,positive
+I would recommend this product delivery,positive
+I would recommend this product product,positive
+I would recommend this product account,positive
+I would recommend this product order,positive
+I would recommend this product support,positive
+Really pleased with my purchase phone,positive
+Really pleased with my purchase laptop,positive
+Really pleased with my purchase application,positive
+Really pleased with my purchase website,positive
+Really pleased with my purchase service,positive
+Really pleased with my purchase delivery,positive
+Really pleased with my purchase product,positive
+Really pleased with my purchase account,positive
+Really pleased with my purchase order,positive
+Really pleased with my purchase support,positive
+I hate this terrible service phone,negative
+I hate this terrible service laptop,negative
+I hate this terrible service application,negative
+I hate this terrible service website,negative
+I hate this terrible service service,negative
+I hate this terrible service delivery,negative
+I hate this terrible service product,negative
+I hate this terrible service account,negative
+I hate this terrible service order,negative
+I hate this terrible service support,negative
+The product is very bad phone,negative
+The product is very bad laptop,negative
+The product is very bad application,negative
+The product is very bad website,negative
+The product is very bad service,negative
+The product is very bad delivery,negative
+The product is very bad product,negative
+The product is very bad account,negative
+The product is very bad order,negative
+The product is very bad support,negative
+Very unhappy with the quality phone,negative
+Very unhappy with the quality laptop,negative
+Very unhappy with the quality application,negative
+Very unhappy with the quality website,negative
+Very unhappy with the quality service,negative
+Very unhappy with the quality delivery,negative
+Very unhappy with the quality product,negative
+Very unhappy with the quality account,negative
+Very unhappy with the quality order,negative
+Very unhappy with the quality support,negative
+Delivery was slow and poor phone,negative
+Delivery was slow and poor laptop,negative
+Delivery was slow and poor application,negative
+Delivery was slow and poor website,negative
+Delivery was slow and poor service,negative
+Delivery was slow and poor delivery,negative
+Delivery was slow and poor product,negative
+Delivery was slow and poor account,negative
+Delivery was slow and poor order,negative
+Delivery was slow and poor support,negative
+The support team was useless phone,negative
+The support team was useless laptop,negative
+The support team was useless application,negative
+The support team was useless website,negative
+The support team was useless service,negative
+The support team was useless delivery,negative
+The support team was useless product,negative
+The support team was useless account,negative
+The support team was useless order,negative
+The support team was useless support,negative
+I am disappointed with the service phone,negative
+I am disappointed with the service laptop,negative
+I am disappointed with the service application,negative
+I am disappointed with the service website,negative
+I am disappointed with the service service,negative
+I am disappointed with the service delivery,negative
+I am disappointed with the service product,negative
+I am disappointed with the service account,negative
+I am disappointed with the service order,negative
+I am disappointed with the service support,negative
+Terrible product and high price phone,negative
+Terrible product and high price laptop,negative
+Terrible product and high price application,negative
+Terrible product and high price website,negative
+Terrible product and high price service,negative
+Terrible product and high price delivery,negative
+Terrible product and high price product,negative
+Terrible product and high price account,negative
+Terrible product and high price order,negative
+Terrible product and high price support,negative
+Very bad customer experience phone,negative
+Very bad customer experience laptop,negative
+Very bad customer experience application,negative
+Very bad customer experience website,negative
+Very bad customer experience service,negative
+Very bad customer experience delivery,negative
+Very bad customer experience product,negative
+Very bad customer experience account,negative
+Very bad customer experience order,negative
+Very bad customer experience support,negative
+The app does not work phone,negative
+The app does not work laptop,negative
+The app does not work application,negative
+The app does not work website,negative
+The app does not work service,negative
+The app does not work delivery,negative
+The app does not work product,negative
+The app does not work account,negative
+The app does not work order,negative
+The app does not work support,negative
+Poor service and quality phone,negative
+Poor service and quality laptop,negative
+Poor service and quality application,negative
+Poor service and quality website,negative
+Poor service and quality service,negative
+Poor service and quality delivery,negative
+Poor service and quality product,negative
+Poor service and quality account,negative
+Poor service and quality order,negative
+Poor service and quality support,negative
+I would not recommend this product phone,negative
+I would not recommend this product laptop,negative
+I would not recommend this product application,negative
+I would not recommend this product website,negative
+I would not recommend this product service,negative
+I would not recommend this product delivery,negative
+I would not recommend this product product,negative
+I would not recommend this product account,negative
+I would not recommend this product order,negative
+I would not recommend this product support,negative
+Really unhappy with my purchase phone,negative
+Really unhappy with my purchase laptop,negative
+Really unhappy with my purchase application,negative
+Really unhappy with my purchase website,negative
+Really unhappy with my purchase service,negative
+Really unhappy with my purchase delivery,negative
+Really unhappy with my purchase product,negative
+Really unhappy with my purchase account,negative
+Really unhappy with my purchase order,negative
+Really unhappy with my purchase support,negative
+I received the product today phone,neutral
+I received the product today laptop,neutral
+I received the product today application,neutral
+I received the product today website,neutral
+I received the product today service,neutral
+I received the product today delivery,neutral
+I received the product today product,neutral
+I received the product today account,neutral
+I received the product today order,neutral
+I received the product today support,neutral
+The service is available now phone,neutral
+The service is available now laptop,neutral
+The service is available now application,neutral
+The service is available now website,neutral
+The service is available now service,neutral
+The service is available now delivery,neutral
+The service is available now product,neutral
+The service is available now account,neutral
+The service is available now order,neutral
+The service is available now support,neutral
+The product has standard quality phone,neutral
+The product has standard quality laptop,neutral
+The product has standard quality application,neutral
+The product has standard quality website,neutral
+The product has standard quality service,neutral
+The product has standard quality delivery,neutral
+The product has standard quality product,neutral
+The product has standard quality account,neutral
+The product has standard quality order,neutral
+The product has standard quality support,neutral
+Delivery was completed yesterday phone,neutral
+Delivery was completed yesterday laptop,neutral
+Delivery was completed yesterday application,neutral
+Delivery was completed yesterday website,neutral
+Delivery was completed yesterday service,neutral
+Delivery was completed yesterday delivery,neutral
+Delivery was completed yesterday product,neutral
+Delivery was completed yesterday account,neutral
+Delivery was completed yesterday order,neutral
+Delivery was completed yesterday support,neutral
+The support team answered my question phone,neutral
+The support team answered my question laptop,neutral
+The support team answered my question application,neutral
+The support team answered my question website,neutral
+The support team answered my question service,neutral
+The support team answered my question delivery,neutral
+The support team answered my question product,neutral
+The support team answered my question account,neutral
+The support team answered my question order,neutral
+The support team answered my question support,neutral
+I used the service this morning phone,neutral
+I used the service this morning laptop,neutral
+I used the service this morning application,neutral
+I used the service this morning website,neutral
+I used the service this morning service,neutral
+I used the service this morning delivery,neutral
+I used the service this morning product,neutral
+I used the service this morning account,neutral
+I used the service this morning order,neutral
+I used the service this morning support,neutral
+The product has a normal price phone,neutral
+The product has a normal price laptop,neutral
+The product has a normal price application,neutral
+The product has a normal price website,neutral
+The product has a normal price service,neutral
+The product has a normal price delivery,neutral
+The product has a normal price product,neutral
+The product has a normal price account,neutral
+The product has a normal price order,neutral
+The product has a normal price support,neutral
+This is my customer feedback phone,neutral
+This is my customer feedback laptop,neutral
+This is my customer feedback application,neutral
+This is my customer feedback website,neutral
+This is my customer feedback service,neutral
+This is my customer feedback delivery,neutral
+This is my customer feedback product,neutral
+This is my customer feedback account,neutral
+This is my customer feedback order,neutral
+This is my customer feedback support,neutral
+The app has three main features phone,neutral
+The app has three main features laptop,neutral
+The app has three main features application,neutral
+The app has three main features website,neutral
+The app has three main features service,neutral
+The app has three main features delivery,neutral
+The app has three main features product,neutral
+The app has three main features account,neutral
+The app has three main features order,neutral
+The app has three main features support,neutral
+The service is available online phone,neutral
+The service is available online laptop,neutral
+The service is available online application,neutral
+The service is available online website,neutral
+The service is available online service,neutral
+The service is available online delivery,neutral
+The service is available online product,neutral
+The service is available online account,neutral
+The service is available online order,neutral
+The service is available online support,neutral
+I purchased this product recently phone,neutral
+I purchased this product recently laptop,neutral
+I purchased this product recently application,neutral
+I purchased this product recently website,neutral
+I purchased this product recently service,neutral
+I purchased this product recently delivery,neutral
+I purchased this product recently product,neutral
+I purchased this product recently account,neutral
+I purchased this product recently order,neutral
+I purchased this product recently support,neutral
+The order status was updated phone,neutral
+The order status was updated laptop,neutral
+The order status was updated application,neutral
+The order status was updated website,neutral
+The order status was updated service,neutral
+The order status was updated delivery,neutral
+The order status was updated product,neutral
+The order status was updated account,neutral
+The order status was updated order,neutral
+The order status was updated support,neutral
